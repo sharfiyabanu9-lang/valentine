@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Our 3rd Valentine – Muss & Babyyy</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: white;
+      text-align: center;
+    }
+
+    header {
+      padding: 70px 20px;
+    }
+
+    h1 { font-size: 3rem; }
+    h2 { font-weight: 300; opacity: 0.9; }
+
+    section {
+      background: rgba(255,255,255,0.08);
+      margin: 20px;
+      padding: 30px;
+      border-radius: 20px;
+      backdrop-filter: blur(6px);
+    }
+
+    .card {
+      margin: 12px 0;
+      padding: 15px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 15px;
+    }
+
+    .butterfly {
+      font-size: 50px;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+      100% { transform: translateY(0); }
+    }
+
+    button {
+      background: #00c6ff;
+      color: #003344;
+      border: none;
+      padding: 12px 30px;
+      border-radius: 30px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background: #7ddcff;
+    }
+
+    /* Popup */
+    .popup {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.6);
+      display: none;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .popup-content {
+      background: linear-gradient(135deg, #1c92d2, #f2fcfe);
+      color: #003344;
+      padding: 30px;
+      border-radius: 25px;
+      max-width: 350px;
+      text-align: center;
+      animation: pop 0.4s ease;
+    }
+
+    @keyframes pop {
+      from { transform: scale(0.7); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    .close {
+      margin-top: 15px;
+      background: #003344;
+      color: white;
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="butterfly">🦋</div>
+    <h1>Our 3rd Valentine</h1>
+    <h2>For My Muss & Babyyy 💙</h2>
+  </header>
+
+  <section>
+    <h2>💫 Our Journey</h2>
+    <p>3 years. Infinite memories. Endless love 💙</p>
+  </section>
+
+  <section>
+    <h2>🦋 About You</h2>
+    <div class="card">My peace 🤍</div>
+    <div class="card">My happiness ✨</div>
+    <div class="card">My comfort 🌙</div>
+    <div class="card">My forever 💍</div>
+  </section>
+
+  <section>
+    <h2>💌 Special Message</h2>
+    <button onclick="openPopup()">Tap for Surprise 💙</button>
+  </section>
+
+  <div class="popup" id="popup">
+    <div class="popup-content">
+      <h2>For My Muss & Babyyy 🦋</h2>
+      <p>
+        Happy 3rd Valentine’s Day my love 💙  
+        Every heartbeat of mine whispers your name.  
+        I choose you today, tomorrow, and forever 🫶  
+        You are my safe place, my dream, my everything 😘
+      </p>
+      <button class="close" onclick="closePopup()">Close 💫</button>
+    </div>
+  </div>
+
+  <footer>
+    Made with endless love 💙🦋
+  </footer>
+
+<script>
+  function openPopup() {
+    document.getElementById("popup").style.display = "flex";
+  }
+  function closePopup() {
+    document.getElementById("popup").style.display = "none";
+  }
+</script>
+
+</body>
+</html>
